@@ -9,7 +9,7 @@ In playbook/roles/files/backup-to-usb.sh and playbook/roles/files/daily-backup.s
 In run_playbook.sh 
 * change to the correct username Add hosts in the hosts files
 
-** Running the playbook **
+**Running the playbook**
 
 * cd ~/RwandaPlaybook/playbook
 * sh run_playbook.sh
